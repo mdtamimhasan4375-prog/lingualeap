@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plans & pricing in taka — LinguaLeap</title><meta name="description" content="LinguaLeap plans from ৳499/month: all 12 languages, live tutor sessions, exam mocks and certificates. Pay with bKash, Nagad or card.">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("ll_theme"))||"light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css"></head><body data-page="pricing">
+<header><div class="nav"><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<nav class="main" id="mainNav"><a href="index.html" data-p="home">Home</a><a href="languages.html" data-p="languages">Languages</a><a href="learn.html" data-p="learn">Learn</a><a href="placement.html" data-p="placement">Placement</a><a href="tutors.html" data-p="tutors">Tutors</a><a href="pricing.html" data-p="pricing">Pricing</a><a href="about.html" data-p="about">About</a><a href="faq.html" data-p="faq">FAQ</a><a href="contact.html" data-p="contact">Contact</a></nav>
+<button class="iconbtn" id="themeBtn" aria-label="Toggle light and dark theme">◐</button>
+<div class="autharea" id="authArea"></div>
+<button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap">
+<div class="pagehead"><p class="eyebrow">Simple pricing in taka</p><h1>Pick your <span class="grad">leap plan</span></h1>
+<p class="lead">Start free, upgrade anytime. Yearly billing gives you two months free, and every paid plan has a 14-day money-back guarantee.</p>
+<p style="margin-top:22px"><span class="toggle"><button id="billMonthly" class="on">Monthly</button><button id="billYearly">Yearly · 2 months free</button></span></p></div>
+<div class="grid" id="planGrid" style="margin-top:36px"></div>
+<div class="panel" style="max-width:640px;margin:36px auto;text-align:center">
+<h3>🎟️ Have a promo code?</h3><p class="muted">New learners save 20% with <b>LEAP20</b>. Students save with <b>STUDENT10</b>.</p>
+<form id="promoForm" class="newsrow" style="max-width:420px;margin:0 auto">
+<input id="promoCode" placeholder="Enter promo code" aria-label="Promo code"><button class="btn small" type="submit">Apply</button></form>
+<p id="promoMsg" style="margin:12px 0 0"></p></div>
+<section><h2 style="text-align:center">Compare every plan</h2>
+<div style="overflow-x:auto;margin-top:20px"><table>
+<tr><th>Feature</th><th>Leap Basic</th><th>Leap Plus</th><th>Leap Pro</th></tr>
+<tr><td>Languages unlocked</td><td>1</td><td>All 12</td><td>All 12</td></tr>
+<tr><td>Interactive lesson path</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Live tutor sessions</td><td>Pay per session</td><td>2 / month</td><td>8 / month</td></tr>
+<tr><td>Exam mock tests</td><td>—</td><td>✓</td><td>✓ with examiner feedback</td></tr>
+<tr><td>Writing correction</td><td>—</td><td>—</td><td>Within 24 hours</td></tr>
+<tr><td>Offline downloads</td><td>—</td><td>✓</td><td>✓</td></tr>
+<tr><td>Certificate</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Support</td><td>Email</td><td>Priority, Bangla &amp; English</td><td>Personal coach</td></tr>
+</table></div></section>
+<section><p class="eyebrow">Payment questions</p><h2>Paying is easy</h2><div id="pricingFaq"></div></section>
+</div></main>
+<footer><div class="wrap"><div class="footgrid">
+<div><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<p class="muted">Bangladesh's joyful language-learning platform: 12 languages, live tutors, exam tracks and a streak you will actually keep.</p>
+<p class="muted small">Level 7, Gulshan Avenue, Dhaka 1212<br>hello@lingualeap.com.bd<br>+880 1700-123456 (Sat–Thu, 9am–9pm)</p></div>
+<div><h4>Learn</h4><a href="languages.html">All 12 courses</a><a href="learn.html">Lesson path</a><a href="placement.html">Free placement test</a><a href="tutors.html">Live tutors</a><a href="pricing.html">Plans &amp; pricing</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Your account</h4><a href="login.html">Log in</a><a href="signup.html">Create free account</a><a href="forgot.html">Reset password</a>
+<h4 style="margin-top:20px">The Daily Leap</h4><p class="muted small">One useful phrase in your language, every morning.</p>
+<form id="newsForm" class="newsrow"><input id="newsEmail" type="email" aria-label="Email for newsletter" placeholder="you@example.com"><button class="btn small" type="submit">Join</button></form></div>
+</div><p class="muted small" style="border-top:2px solid var(--line);padding-top:18px;margin-top:28px">© 2026 LinguaLeap, Dhaka, Bangladesh. Small leaps, every day. 🐸</p></div></footer>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="app.js"></script></body></html>

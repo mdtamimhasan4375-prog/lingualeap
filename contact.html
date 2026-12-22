@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact us — LinguaLeap</title><meta name="description" content="Contact LinguaLeap support in Bangla or English: courses, payments, tutor bookings and technical help, Sat–Thu 9am–9pm.">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("ll_theme"))||"light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css"></head><body data-page="contact">
+<header><div class="nav"><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<nav class="main" id="mainNav"><a href="index.html" data-p="home">Home</a><a href="languages.html" data-p="languages">Languages</a><a href="learn.html" data-p="learn">Learn</a><a href="placement.html" data-p="placement">Placement</a><a href="tutors.html" data-p="tutors">Tutors</a><a href="pricing.html" data-p="pricing">Pricing</a><a href="about.html" data-p="about">About</a><a href="faq.html" data-p="faq">FAQ</a><a href="contact.html" data-p="contact">Contact</a></nav>
+<button class="iconbtn" id="themeBtn" aria-label="Toggle light and dark theme">◐</button>
+<div class="autharea" id="authArea"></div>
+<button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap">
+<div class="pagehead"><p class="eyebrow">We reply within one working day</p>
+<h1>Talk to <span class="grad">a human</span></h1>
+<p class="lead">Questions about courses, payments or bookings? Message us in Bangla or English — support hours Sat–Thu, 9am–9pm Bangladesh time.</p></div>
+<div class="grid2" style="align-items:start;margin-top:30px">
+<form id="contactForm" class="formcard wide" style="margin:0" novalidate>
+<h2 style="font-size:1.5rem">Send a message</h2>
+<label>Your name</label><input id="ctName" autocomplete="name"><div class="err" id="e-ctName"></div>
+<label>Email</label><input id="ctEmail" type="email" autocomplete="email"><div class="err" id="e-ctEmail"></div>
+<label>Topic</label><select id="ctTopic"><option>Course advice</option><option>Payment &amp; refunds</option><option>Tutor bookings</option><option>Exam preparation</option><option>Technical help</option><option>Something else</option></select>
+<label>Message</label><textarea id="ctMsg" rows="5"></textarea><div class="err" id="e-ctMsg"></div>
+<button class="btn block" type="submit" style="margin-top:14px">Send message</button></form>
+<div>
+<div class="panel"><h3>📍 Visit us</h3><p class="muted">Level 7, Gulshan Avenue, Dhaka 1212<br>Open Sat–Thu, 9am–9pm for counselling and placement tests.</p></div>
+<div class="panel"><h3>📞 Call or WhatsApp</h3><p class="muted"><a href="tel:+8801700123456">+880 1700-123456</a><br>Free counselling for IELTS, JLPT, TOPIK and Goethe tracks.</p></div>
+<div class="panel"><h3>✉️ Email</h3><p class="muted"><a href="mailto:hello@lingualeap.com.bd">hello@lingualeap.com.bd</a><br>For refunds include your order ID — we process within 3 working days.</p></div>
+<img src="images/paris.jpg" alt="The Eiffel Tower in Paris" style="width:100%;height:220px;object-fit:cover;border-radius:24px;box-shadow:var(--shadow)">
+</div></div>
+</div></main>
+<footer><div class="wrap"><div class="footgrid">
+<div><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<p class="muted">Bangladesh's joyful language-learning platform: 12 languages, live tutors, exam tracks and a streak you will actually keep.</p>
+<p class="muted small">Level 7, Gulshan Avenue, Dhaka 1212<br>hello@lingualeap.com.bd<br>+880 1700-123456 (Sat–Thu, 9am–9pm)</p></div>
+<div><h4>Learn</h4><a href="languages.html">All 12 courses</a><a href="learn.html">Lesson path</a><a href="placement.html">Free placement test</a><a href="tutors.html">Live tutors</a><a href="pricing.html">Plans &amp; pricing</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Your account</h4><a href="login.html">Log in</a><a href="signup.html">Create free account</a><a href="forgot.html">Reset password</a>
+<h4 style="margin-top:20px">The Daily Leap</h4><p class="muted small">One useful phrase in your language, every morning.</p>
+<form id="newsForm" class="newsrow"><input id="newsEmail" type="email" aria-label="Email for newsletter" placeholder="you@example.com"><button class="btn small" type="submit">Join</button></form></div>
+</div><p class="muted small" style="border-top:2px solid var(--line);padding-top:18px;margin-top:28px">© 2026 LinguaLeap, Dhaka, Bangladesh. Small leaps, every day. 🐸</p></div></footer>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="app.js"></script></body></html>

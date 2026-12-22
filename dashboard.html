@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My dashboard — LinguaLeap</title><meta name="description" content="Your LinguaLeap dashboard: XP, streak calendar, enrolled courses, tutor bookings, payments and achievements.">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("ll_theme"))||"light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css"></head><body data-page="dashboard">
+<header><div class="nav"><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<nav class="main" id="mainNav"><a href="index.html" data-p="home">Home</a><a href="languages.html" data-p="languages">Languages</a><a href="learn.html" data-p="learn">Learn</a><a href="placement.html" data-p="placement">Placement</a><a href="tutors.html" data-p="tutors">Tutors</a><a href="pricing.html" data-p="pricing">Pricing</a><a href="about.html" data-p="about">About</a><a href="faq.html" data-p="faq">FAQ</a><a href="contact.html" data-p="contact">Contact</a></nav>
+<button class="iconbtn" id="themeBtn" aria-label="Toggle light and dark theme">◐</button>
+<div class="autharea" id="authArea"></div>
+<button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap">
+<div class="pagehead" style="text-align:left"><p class="eyebrow">My dashboard</p>
+<h1 id="dashHello">Your learning dashboard</h1>
+<p class="lead">Your XP, streak, courses, bookings and achievements — all in one place.</p></div>
+<div id="dashGuest" class="panel" style="display:none;text-align:center">
+<h3>👋 You are browsing as a guest</h3>
+<p class="muted">Your lesson progress on this device is shown below. Create a free account to keep your courses, bookings and payments tied to you.</p>
+<p><a class="btn" href="signup.html">Create free account</a> <a class="btn ghost" href="login.html">Log in</a></p></div>
+<div class="dashgrid" id="dashStats"></div>
+<div class="grid2" style="align-items:start">
+<div class="panel"><h3>🔥 Streak calendar</h3><p class="muted small" id="calTitle"></p>
+<div class="cal" id="streakCal"></div>
+<p style="margin-top:16px"><a class="btn small teal" href="learn.html">Do today's lesson</a></p></div>
+<div class="panel"><h3>🏅 Achievements</h3><div class="badges" id="badgeBox" style="grid-template-columns:1fr 1fr"></div></div>
+</div>
+<div class="panel"><h3>📚 My courses &amp; plans</h3><div id="enrolledBox"></div></div>
+<div class="grid2" style="align-items:start">
+<div class="panel"><h3>♡ Saved courses</h3><div id="savedBox"></div></div>
+<div class="panel"><h3>📅 Tutor bookings</h3><div id="bookingBox"></div></div>
+</div>
+<div class="panel"><h3>🧾 Payments</h3><div id="paymentBox"></div></div>
+<div class="panel"><h3>⚙️ Settings</h3>
+<form id="settingsForm">
+<label>Display name</label><input id="setName" autocomplete="name">
+<div class="grid2"><div><label>Daily goal (minutes)</label>
+<select id="setGoal"><option value="5">5 — gentle</option><option value="15">15 — regular</option><option value="30">30 — serious</option><option value="60">60 — intense</option></select></div>
+<div><label>Main language</label>
+<select id="setLang"><option>English</option><option>Japanese</option><option>Korean</option><option>German</option><option>French</option><option>Spanish</option><option>Italian</option><option>Arabic</option><option>Mandarin</option></select></div></div>
+<label class="checkrow"><input type="checkbox" id="setReminders"> <span>Send me a daily streak reminder</span></label>
+<button class="btn" type="submit">Save settings</button></form></div>
+</div></main>
+<footer><div class="wrap"><div class="footgrid">
+<div><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<p class="muted">Bangladesh's joyful language-learning platform: 12 languages, live tutors, exam tracks and a streak you will actually keep.</p>
+<p class="muted small">Level 7, Gulshan Avenue, Dhaka 1212<br>hello@lingualeap.com.bd<br>+880 1700-123456 (Sat–Thu, 9am–9pm)</p></div>
+<div><h4>Learn</h4><a href="languages.html">All 12 courses</a><a href="learn.html">Lesson path</a><a href="placement.html">Free placement test</a><a href="tutors.html">Live tutors</a><a href="pricing.html">Plans &amp; pricing</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Your account</h4><a href="login.html">Log in</a><a href="signup.html">Create free account</a><a href="forgot.html">Reset password</a>
+<h4 style="margin-top:20px">The Daily Leap</h4><p class="muted small">One useful phrase in your language, every morning.</p>
+<form id="newsForm" class="newsrow"><input id="newsEmail" type="email" aria-label="Email for newsletter" placeholder="you@example.com"><button class="btn small" type="submit">Join</button></form></div>
+</div><p class="muted small" style="border-top:2px solid var(--line);padding-top:18px;margin-top:28px">© 2026 LinguaLeap, Dhaka, Bangladesh. Small leaps, every day. 🐸</p></div></footer>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="app.js"></script></body></html>

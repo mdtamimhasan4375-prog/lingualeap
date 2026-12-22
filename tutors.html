@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Live language tutors — LinguaLeap</title><meta name="description" content="Book live one-to-one sessions with certified LinguaLeap tutors for English, Japanese, Korean, German, French, Spanish and Italian.">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("ll_theme"))||"light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css"></head><body data-page="tutors">
+<header><div class="nav"><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<nav class="main" id="mainNav"><a href="index.html" data-p="home">Home</a><a href="languages.html" data-p="languages">Languages</a><a href="learn.html" data-p="learn">Learn</a><a href="placement.html" data-p="placement">Placement</a><a href="tutors.html" data-p="tutors">Tutors</a><a href="pricing.html" data-p="pricing">Pricing</a><a href="about.html" data-p="about">About</a><a href="faq.html" data-p="faq">FAQ</a><a href="contact.html" data-p="contact">Contact</a></nav>
+<button class="iconbtn" id="themeBtn" aria-label="Toggle light and dark theme">◐</button>
+<div class="autharea" id="authArea"></div>
+<button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap">
+<div class="pagehead"><p class="eyebrow">Live one-to-one lessons</p><h1>Meet your <span class="grad">tutors</span></h1>
+<p class="lead">Certified, friendly and obsessed with your progress. Book a 30-minute trial, pick a time that suits Bangladesh hours, and get your joining link by email.</p></div>
+<div class="toolbar"><input class="grow" id="tutorSearch" type="search" placeholder="Search by name or speciality…" aria-label="Search tutors">
+<select id="tutorLang" style="width:auto" aria-label="Filter tutors by language"></select>
+<b id="tutorCount" class="muted"></b></div>
+<div class="grid4" id="tutorGrid"></div>
+<section><div class="grid2" style="align-items:center">
+<img src="images/online-desk.jpg" alt="A learner joining an online tutor session" style="width:100%;height:340px;object-fit:cover;border-radius:28px;box-shadow:var(--shadow)">
+<div><p class="eyebrow">How tutor sessions work</p><h2>Real conversation, real feedback</h2>
+<p class="lead">Sessions run on video call with shared notes and homework after every lesson. Reschedule free up to 4 hours before, and Plus/Pro plans include monthly sessions.</p>
+<p><a class="btn" href="pricing.html">See plans with tutor sessions</a></p></div></div></section>
+</div></main>
+<footer><div class="wrap"><div class="footgrid">
+<div><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<p class="muted">Bangladesh's joyful language-learning platform: 12 languages, live tutors, exam tracks and a streak you will actually keep.</p>
+<p class="muted small">Level 7, Gulshan Avenue, Dhaka 1212<br>hello@lingualeap.com.bd<br>+880 1700-123456 (Sat–Thu, 9am–9pm)</p></div>
+<div><h4>Learn</h4><a href="languages.html">All 12 courses</a><a href="learn.html">Lesson path</a><a href="placement.html">Free placement test</a><a href="tutors.html">Live tutors</a><a href="pricing.html">Plans &amp; pricing</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Your account</h4><a href="login.html">Log in</a><a href="signup.html">Create free account</a><a href="forgot.html">Reset password</a>
+<h4 style="margin-top:20px">The Daily Leap</h4><p class="muted small">One useful phrase in your language, every morning.</p>
+<form id="newsForm" class="newsrow"><input id="newsEmail" type="email" aria-label="Email for newsletter" placeholder="you@example.com"><button class="btn small" type="submit">Join</button></form></div>
+</div><p class="muted small" style="border-top:2px solid var(--line);padding-top:18px;margin-top:28px">© 2026 LinguaLeap, Dhaka, Bangladesh. Small leaps, every day. 🐸</p></div></footer>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="app.js"></script></body></html>

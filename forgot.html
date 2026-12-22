@@ -1,0 +1,38 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reset password — LinguaLeap</title><meta name="description" content="Reset your LinguaLeap password with a verification code sent to your email.">
+<script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem("ll_theme"))||"light"}catch(e){}</script>
+<link rel="stylesheet" href="style.css"></head><body data-page="forgot">
+<header><div class="nav"><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<nav class="main" id="mainNav"><a href="index.html" data-p="home">Home</a><a href="languages.html" data-p="languages">Languages</a><a href="learn.html" data-p="learn">Learn</a><a href="placement.html" data-p="placement">Placement</a><a href="tutors.html" data-p="tutors">Tutors</a><a href="pricing.html" data-p="pricing">Pricing</a><a href="about.html" data-p="about">About</a><a href="faq.html" data-p="faq">FAQ</a><a href="contact.html" data-p="contact">Contact</a></nav>
+<button class="iconbtn" id="themeBtn" aria-label="Toggle light and dark theme">◐</button>
+<div class="autharea" id="authArea"></div>
+<button class="iconbtn" id="menuBtn" aria-label="Menu">☰</button></div></header>
+<main><div class="wrap">
+<div class="formcard"><div style="text-align:center"><span style="font-size:3rem">🔑</span>
+<h1 style="font-size:2rem">Reset your password</h1>
+<p class="muted">Enter your account email and we will send a 6-digit verification code.</p></div>
+<form id="forgotForm" novalidate>
+<label>Account email</label><input id="fgEmail" type="email" autocomplete="email" placeholder="you@example.com"><div class="err" id="e-fgEmail"></div>
+<div id="codeNotice" class="panel" style="display:none;text-align:center;margin:16px 0"></div>
+<div id="step2" style="display:none">
+<label>6-digit code</label><input id="fgCode" inputmode="numeric" maxlength="6"><div class="err" id="e-fgCode"></div>
+<label>New password</label><div class="pwrow"><input id="fgPw" type="password" autocomplete="new-password"><button type="button" onclick="togglePw('fgPw',this)">Show</button></div><div class="err" id="e-fgPw"></div>
+<label>Confirm new password</label><div class="pwrow"><input id="fgPw2" type="password" autocomplete="new-password"><button type="button" onclick="togglePw('fgPw2',this)">Show</button></div><div class="err" id="e-fgPw2"></div>
+</div>
+<button class="btn block" type="submit" id="fgSubmit" style="margin-top:14px">Send verification code</button></form>
+<p class="muted" style="text-align:center;margin-top:20px">Remembered it? <a href="login.html"><b>Back to log in</b></a></p></div>
+</div></main>
+<footer><div class="wrap"><div class="footgrid">
+<div><a class="logo" href="index.html"><span class="frog">🐸</span>Lingua<span>Leap</span></a>
+<p class="muted">Bangladesh's joyful language-learning platform: 12 languages, live tutors, exam tracks and a streak you will actually keep.</p>
+<p class="muted small">Level 7, Gulshan Avenue, Dhaka 1212<br>hello@lingualeap.com.bd<br>+880 1700-123456 (Sat–Thu, 9am–9pm)</p></div>
+<div><h4>Learn</h4><a href="languages.html">All 12 courses</a><a href="learn.html">Lesson path</a><a href="placement.html">Free placement test</a><a href="tutors.html">Live tutors</a><a href="pricing.html">Plans &amp; pricing</a></div>
+<div><h4>Company</h4><a href="about.html">About us</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><a href="dashboard.html">My dashboard</a></div>
+<div><h4>Your account</h4><a href="login.html">Log in</a><a href="signup.html">Create free account</a><a href="forgot.html">Reset password</a>
+<h4 style="margin-top:20px">The Daily Leap</h4><p class="muted small">One useful phrase in your language, every morning.</p>
+<form id="newsForm" class="newsrow"><input id="newsEmail" type="email" aria-label="Email for newsletter" placeholder="you@example.com"><button class="btn small" type="submit">Join</button></form></div>
+</div><p class="muted small" style="border-top:2px solid var(--line);padding-top:18px;margin-top:28px">© 2026 LinguaLeap, Dhaka, Bangladesh. Small leaps, every day. 🐸</p></div></footer>
+<div class="modal-bg" id="modalBg"><div class="modal" id="modalBox" role="dialog" aria-modal="true"></div></div>
+<div id="toasts" aria-live="polite"></div>
+<script src="app.js"></script></body></html>
